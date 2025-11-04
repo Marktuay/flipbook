@@ -1,0 +1,32 @@
+# Node
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Build outputs
+dist/
+build/
+
+# Thumbnails or large generated files
+thumb/
+
+# PDF worker/sandbox caches
+*.log
+
+# Ignore temporary files
+*.tmp
+*.swp
